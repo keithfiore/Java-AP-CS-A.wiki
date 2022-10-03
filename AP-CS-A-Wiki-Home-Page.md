@@ -1,4 +1,3 @@
-> ![](https://github.com/keithfiore/Java-AP-CS-A/blob/e9998620a604c6849080ff00359d7fbdbb0e4a2e/images/apcsa.png)
 ***
 ## Welcome to the Java AP CS A wiki!! [AP CS A - Java]
 
