@@ -1,4 +1,7 @@
 ***
+https://github.com/keithfiore/Java-AP-CS-A/blob/b56cc1e86ba00d7ff2880e94cea1f166b9854a4d/images/apcsa.png
+***
+
 ## Welcome to the Java AP CS A wiki!! [AP CS A - Java]
 
 ### Course Overview
@@ -42,4 +45,4 @@ Textbook(s) for the class:
 * https://greenteapress.com/thinkjava7/thinkjava2.pdf
 * https://studio.code.org/courses/csa-2022?section_id=4196255
 
-![](https://github.com/keithfiore/Java-AP-CS-A/blob/e9998620a604c6849080ff00359d7fbdbb0e4a2e/images/apcsa.png)
+![](https://github.com/keithfiore/Java-AP-CS-A/blob/b56cc1e86ba00d7ff2880e94cea1f166b9854a4d/images/apcsa.png)
