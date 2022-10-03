@@ -1,8 +1,8 @@
-***
+*** ## Welcome to the Java AP CS A wiki!! [AP CS A - Java]
+
 ![](https://github.com/keithfiore/Java-AP-CS-A/blob/b56cc1e86ba00d7ff2880e94cea1f166b9854a4d/images/apcsa.png)
 ***
 
-## Welcome to the Java AP CS A wiki!! [AP CS A - Java]
 
 ### Course Overview
 AP Computer Science A is an introductory college-level computer science course. Students cultivate their understanding of coding through analyzing, writing, and testing code as they explore concepts like modularity, variables, and control structures.
